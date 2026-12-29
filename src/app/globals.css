@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --clinic-primary: #0F766E;
+  --clinic-primary-hover: #115E59;
+  --clinic-primary-soft: #F0FDFA;
+  --clinic-accent: #16A34A;
+  --clinic-accent-hover: #15803D;
+  --clinic-star: #D97706;
+  --clinic-bg: #FAFAFA;
+  --clinic-surface: #FFFFFF;
+  --clinic-text: #0F172A;
+  --clinic-muted: #475569;
+  --clinic-border: #E2E8F0;
+}
+
+@theme inline {
+  --color-clinic-primary: var(--clinic-primary);
+  --color-clinic-primary-hover: var(--clinic-primary-hover);
+  --color-clinic-primary-soft: var(--clinic-primary-soft);
+  --color-clinic-accent: var(--clinic-accent);
+  --color-clinic-accent-hover: var(--clinic-accent-hover);
+  --color-clinic-star: var(--clinic-star);
+  --color-clinic-bg: var(--clinic-bg);
+  --color-clinic-surface: var(--clinic-surface);
+  --color-clinic-text: var(--clinic-text);
+  --color-clinic-muted: var(--clinic-muted);
+  --color-clinic-border: var(--clinic-border);
+
+  --font-heading: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--clinic-bg);
+  color: var(--clinic-text);
+}
+
+::selection {
+  background-color: var(--clinic-primary-soft);
+  color: var(--clinic-primary);
+}
